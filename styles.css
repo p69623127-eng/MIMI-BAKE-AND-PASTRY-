@@ -16,3 +16,31 @@ img{background:#f8e8ee}
 .floating-whatsapp:focus-visible{outline-color:#20b86a}
 @media(min-width:1200px){.hero{padding-left:max(9%,calc((100vw - 1180px)/2));padding-right:max(9%,calc((100vw - 1180px)/2))}.section{padding-left:max(9%,calc((100vw - 1180px)/2));padding-right:max(9%,calc((100vw - 1180px)/2))}}
 @media(max-width:760px){.hero-photo-wrap{border-width:6px}.trust-strip{padding-top:20px;padding-bottom:20px}.story-image{padding-right:22px;padding-bottom:22px}.round-seal{right:-8px;width:96px;height:96px}.contact-details{overflow-wrap:anywhere}}
+
+
+/* Mimi brand artwork, ordering form and responsive refinements */
+.hero-photo-wrap img{object-position:center center}
+.order-section{background:linear-gradient(180deg,#fff7fa,#fff)}
+.order-form{max-width:680px;margin:0 auto;padding:34px;background:#fff;border:1px solid var(--line);box-shadow:0 14px 45px #7d24400d;display:grid;grid-template-columns:1fr;gap:10px}
+.order-form label{font-size:12px;font-weight:700;color:var(--deep);margin-top:8px}
+.order-form label span{font-weight:400;color:var(--muted)}
+.order-form input,.order-form select,.order-form textarea{width:100%;font:13px var(--sans);color:var(--ink);background:#fffdfd;border:1px solid #e8d6de;border-radius:3px;padding:13px 14px;min-height:46px}
+.order-form textarea{resize:vertical;line-height:1.6}
+.order-form input:focus,.order-form select:focus,.order-form textarea:focus{outline:2px solid #ee8ab2;outline-offset:2px;border-color:var(--pink)}
+.order-form button{justify-self:start;margin-top:12px;border:0;cursor:pointer;font-family:var(--sans)}
+.form-note{font-size:11px;color:var(--muted);line-height:1.6;margin:2px 0 0}
+.gallery-grid{grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:220px 220px}
+.gallery-grid figure img{object-position:center}
+.gallery-grid .gallery-large img{object-position:center}
+#cakes,#pastries,#food{scroll-margin-top:110px}
+@media(max-width:760px){
+ .order-form{padding:23px 18px}
+ .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:220px 180px 180px}
+ .gallery-large{grid-column:span 2;grid-row:auto}
+ .contact-details{grid-template-columns:1fr 1fr}
+}
+@media(max-width:420px){
+ .order-form{padding:19px 14px}
+ .gallery-grid{grid-template-rows:190px 150px 150px}
+ .contact-details{grid-template-columns:1fr}
+}
