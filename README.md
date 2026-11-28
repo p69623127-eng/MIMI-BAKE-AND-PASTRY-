@@ -2,17 +2,29 @@
 
 **Taste Made With Love** · Kaduna, Nigeria
 
-A lightweight, responsive bakery and catering website built with HTML, CSS and vanilla JavaScript.
+A responsive static website for Mimi Bake and Pastry, built with HTML, CSS and vanilla JavaScript.
 
 ## Website sections
-- Home / hero and WhatsApp ordering
-- Our story
-- Cakes, pastries, snacks and catering
-- Gallery
-- Contact information and social profile search links
+- Home / branded hero and WhatsApp ordering
+- About the baker
+- Wedding and celebration cakes
+- Pastries and snacks
+- Soups, rice, stew and catering
+- Image gallery
+- WhatsApp order enquiry form
+- Contact details and social profile search links
+
+## Required brand image assets
+The website references these files from the repository root. Create an `assets/` folder and upload all five JPG files there:
+
+- `assets/mimi-branding.jpg` — generated Mimi Bake and Pastry promotional artwork, including the round portrait on the cake box
+- `assets/mimi-chef.jpg` — baker portrait supplied by the client
+- `assets/wedding-cake.jpg` — generated wedding cake visual
+- `assets/pastries-snacks.jpg` — pastries and cupcakes crop from the branded artwork
+- `assets/soup-delicacies.jpg` — soup crop from the supplied kitchen photo
 
 ## Local preview
-Open `index.html` in a browser, or run a simple local server:
+Open `index.html` in a browser, or run:
 
 ```bash
 python -m http.server 8000
@@ -29,10 +41,7 @@ Then visit `http://localhost:8000`.
 - TikTok: Empress Onyi
 
 ## Deployment
-This is a static site and can be deployed on Cloudflare Pages with no build command. Set the output directory to `/` (repository root).
+Static site; no build command is required. Cloudflare Pages can use the repository root as the output directory. Do not deploy until the five image assets have been uploaded and the final browser checks are complete.
 
-## Brand credit
-The site preserves the business branding and includes the requested “Designed & Developed by MIRACODE” footer credit. The MIRACODE portfolio URL should be added to the footer link once supplied.
-
-## Brand imagery
-The current build uses optimized remote editorial food imagery as temporary visual assets. Add the approved Mimi portrait and pink packaging concept into an `assets/` directory and replace the temporary image URLs in `index.html` to make those exact brand visuals part of the deployed site.
+## Footer credit
+The requested footer credit is included: **Designed & Developed by MIRACODE**. The link currently points to the supplied GitHub account profile as a temporary destination; replace it with the portfolio URL when provided.
